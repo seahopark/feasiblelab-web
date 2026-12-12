@@ -59,7 +59,7 @@ h1, h2, h3, p { margin: 0; }
 header.nav { position: sticky; top: 0; z-index: 50; background: var(--ef-panel); border-bottom: 1px solid var(--ef-line); }
 header.nav .in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding-top: 10px; padding-bottom: 6px; }
 header.nav ul { display: flex; gap: 20px; order: 3; width: 100%; overflow-x: auto; white-space: nowrap; padding-bottom: 2px; }
-header.nav ul a { text-decoration: none; font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0; color: var(--ef-fg-2); }
+header.nav ul a { text-decoration: none; font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 6px; margin: 0 -6px; color: var(--ef-fg-2); }
 header.nav ul a:hover { color: var(--ef-blue); }
 .cta-nav { background: var(--ef-blue); color: #fff; border-radius: var(--ef-radius); text-decoration: none; font-weight: 700; font-size: 15px; padding: 9px 16px; display: inline-block; }
 
@@ -106,13 +106,12 @@ header.nav ul a:hover { color: var(--ef-blue); }
 .st { font: 700 12px/1.6 var(--ef-font-mono); padding: 2px 8px; border-radius: 3px; justify-self: end; align-self: center; grid-row: 1; grid-column: 2; }
 .st.live { background: var(--ef-live-bg); color: var(--ef-live-fg); }
 .st.soon { background: var(--ef-soon-bg); color: var(--ef-soon-fg); }
-.lk { font: 13px/1.6 var(--ef-font-mono); color: var(--ef-blue); text-decoration: none; margin-top: 4px; grid-column: 1 / -1; overflow-wrap: anywhere; }
+.lk { font: 13px/1.6 var(--ef-font-mono); color: var(--ef-blue); text-decoration: none; margin-top: 2px; padding: 2px 0; grid-column: 1 / -1; overflow-wrap: anywhere; }
 .lk:hover { text-decoration: underline; }
 
 /* ---------- Teaching ---------- */
 .topic { padding: 14px 16px; border-top: 1px solid var(--ef-line-soft); }
 .topic:first-child { border-top: 0; }
-.tn { font: 700 12px/1.4 var(--ef-font-mono); color: var(--ef-fg-3); }
 .topic h3 { font-size: 16px; margin: 2px 0 4px; }
 .topic p { color: var(--ef-fg-2); }
 .slead { margin: 0; padding: 14px 16px; color: var(--ef-fg-2); }
@@ -145,7 +144,7 @@ header.nav ul a:hover { color: var(--ef-blue); }
 /* ---------- Contact ---------- */
 .contact { padding: 14px 0 24px; }
 .contact .wrap { background: var(--ef-blue); border-color: var(--ef-blue); color: #fff; padding: 22px 18px; }
-.contact .lab { color: var(--ef-blue-pale); }
+.contact .lab { color: var(--ef-blue-note); }
 .contact h2 { font-size: 22px; line-height: 1.35; margin: 6px 0 16px; }
 .contact-guide { max-width: 620px; margin: -6px 0 16px; color: var(--ef-blue-note); }
 .contact .b1 { background: #fff; color: var(--ef-blue); }
